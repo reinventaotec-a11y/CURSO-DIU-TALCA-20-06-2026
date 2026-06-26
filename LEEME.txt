@@ -1,0 +1,28 @@
+INSTRUCCIONES - DIPLOMAS CON VALIDACIÓN QR
+============================================
+
+CONTENIDO DE ESTE PAQUETE:
+- /diplomas/  -> 11 diplomas en PDF, listos para imprimir o enviar (8 curso DIU No Hormonal + 3 curso Implante)
+- verificar.html -> página de verificación, debes subirla a tu repositorio de GitHub
+- Control_Diplomas_Codigos.xlsx -> planilla con el código de cada persona, para tu respaldo interno
+
+PASOS PARA ACTIVAR LA VERIFICACIÓN:
+1. Entra a tu repositorio en GitHub: reinventaotec-a11y.github.io
+2. Click en "Add file" -> "Upload files"
+3. Arrastra el archivo verificar.html a la página
+4. Click en "Commit changes"
+5. Ve a Settings -> Pages y confirma que el sitio esté activo (Source: main, /root)
+6. Espera 1-2 minutos. Tu página quedará en:
+   https://reinventaotec-a11y.github.io/verificar.html
+
+CÓMO FUNCIONAN LOS QR:
+Cada diploma en PDF ya tiene su código QR insertado, apuntando a:
+https://reinventaotec-a11y.github.io/verificar.html?id=CODIGO
+
+Al escanearlo, se abre la página y muestra automáticamente los datos
+del diploma (nombre, curso, asistencia, nota, fecha) si el código es válido.
+
+SI AGREGAS MÁS DIPLOMAS EN EL FUTURO:
+Vuelve a pedirme generar el lote nuevo - yo actualizo el archivo
+verificar.html con todos los códigos (los anteriores + los nuevos)
+para que no se pierda la validación de diplomas previos.
